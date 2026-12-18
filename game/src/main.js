@@ -3,6 +3,8 @@
 // cards that strike, shield, heal, draw or double the next blow. First keeper
 // to dim the rival's health to zero wins the festival night.
 // Controls: click/tap a card to play it, keys 1-7 play a card, Enter ends turn.
+// Balance note: shields and heals keep games close, so double-blow cards are
+// rare and energy cards never chain into a second full turn.
 
 const cv = document.getElementById('game');
 const ctx = cv.getContext('2d');
